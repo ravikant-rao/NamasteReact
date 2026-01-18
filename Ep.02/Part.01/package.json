@@ -1,0 +1,13 @@
+{
+  "name": "ep.02",
+  "version": "1.0.0",
+  "description": "This is Namaste React by Akshay",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "Ravikant",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.16.3"
+  }
+}

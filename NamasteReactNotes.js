@@ -1,4 +1,4 @@
-//!----------------EPICODE-01-------------
+//!----------------EPISODE-01-------------
 //  How to print Hello World With HTML
 //  How to print Hello World With JavaScript
 //  How to print Hello World With React CDN
@@ -23,3 +23,30 @@
  </div>
  */
 // What ever written in the root div of the page will be replace by React after rendering but not effect up or down side of that div.
+
+//!----------------EPISODE-02-------------
+//  How to create our own create react app from scrach
+//  --> npm init
+//  package.json file is configration for npm
+//  One of the important package in our project is bundler.
+//  We can use any of the bundler like Vite, WebPack, Parcel
+//  --> npm install -D parcel
+//  Tilde sign will update automatically majaor version of that dependency where as caret(^) will update only minor versions.
+//  Package lock.json will lock the current version of the dependency but package.json will update their version
+//  Node module contain all the codes of the packages. 
+//  When a dependency has their own dependency and as go on then its know as TRANSITIVE DEPENDECIES.
+//  --> .gitignore /node_modules
+//  --> npx parcel index.html 
+//  part.02 --> npm i -D vite  npx vite for running
+//  installing react in our project for that --- npm install react
+//  installing react dom ---- npm i react-dom
+//  Now for using react we have to import it as import React from "react"
+//  For using import/export we have to change script file as type module.
+//?  Parcel
+//  Dev Build, Local Server, HMR = Hot Module Replacement(auto refresh changes), It uses file watching algorithm.
+//  It does caching for faster buids, image optimization, minification, differential bundling (for supporting older browsers),
+//  npx parcel build index.html(for building)
+//  We can define browser list in json for which all browsers our app will support.
+/// This is how we can create create-react-app from scrach..
+
+
