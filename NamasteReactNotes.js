@@ -49,4 +49,28 @@
 //  We can define browser list in json for which all browsers our app will support.
 /// This is how we can create create-react-app from scrach..
 
+//!----------------EPISODE-03-------------
+//  Creating script for starting our project in dev mode.
+//  After creating script now we will use npm run dev and npm run build.
+//  When we use React.createElement then it will just creat an object while rendering it will be converted into HTML element.
+//  It was very hard to create element with core react so then after JSX comes in the picture.
+//  JSX - HTML like or XML-like syntax
+//  Browser does not understand JSX so it will be transpile befor reaches to the JS Engine by vite or parcel(who get done by Babel)
+//  JSX ==> React.createElement => ReactElement-JS Object => HTMLElement(render)
+//  Multiple line jsx have to wrap in brackets.
+//  React Component
+//  Class Based Component - Old 
+//  Functional Component - New
+/**const HeadingComponent = ()=>{
+    return 
+    <>
+     <OtherComponent/>
+     <h1>Heading of Funtional Component</h1>
+    </>
+    }**/
+//  It's normal javascript function which return somoe jsx.
+//  When put other component in one component it's known as component composition.
+//  We can write any javascript code inside jsx with {}.
+//  <h1>{total}</h1>
+//  JSX prevent if there is any malicious attack.
 

@@ -1,0 +1,29 @@
+{
+  "name": "part.01",
+  "version": "1.0.0",
+  "description": "episode 3",
+  "homepage": "https://github.com/n/a#readme",
+  "bugs": {
+    "url": "https://github.com/n/a/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/n/a.git"
+  },
+  "license": "ISC",
+  "author": "Ravikant",
+  "type": "commonjs",
+  "main": "App.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  }
+}
