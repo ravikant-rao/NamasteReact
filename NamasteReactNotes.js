@@ -74,3 +74,22 @@
 //  <h1>{total}</h1>
 //  JSX prevent if there is any malicious attack.
 
+//!----------------EPISODE-04-------------
+//  Creating Food delivery app.
+//  Planning of app UI
+/** Header
+ *  - Logo
+ *  - nav-items
+ *  Body
+ *  - search
+ *  - restaurant container
+ *    - restaurant-card
+ *    - img, name of res, cusine
+ *  Footer
+ *  - copyright
+ *  - links
+ *  - address
+ * 
+ */
+//  Pros are normal argument to a function.
+//  We have to give unique key if we itrate in React.

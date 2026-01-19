@@ -1,0 +1,3 @@
+//   What is prosps
+//  How to pass data dynamically to a component
+//  How we can pass props and how to reuse an component in javascript.

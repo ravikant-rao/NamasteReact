@@ -1,0 +1,48 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    border: 1px solid black;
+}
+
+.header-logo{
+    width: 110px;
+    padding-left: 20px;
+}
+
+.nav-items > ul {
+    display: flex;
+    list-style-type: none;
+    padding-right: 65px;
+
+}
+
+.nav-items > ul > li{
+    padding-inline: 15px;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.res-card{
+    width: 255px;
+    padding: 10px;
+    margin: 9px;
+    background-color: #f0f0f0;
+}
+
+.res-card:hover{
+    border: 1px solid black;
+    cursor: pointer;
+
+}
+
+.res-logo{
+    width: 180px;
+    border-radius: 7%;
+}
+
+.res-container{
+    display: flex;
+    flex-wrap: wrap;
+}
